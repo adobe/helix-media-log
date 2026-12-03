@@ -1,3 +1,10 @@
+## [1.2.4](https://github.com/adobe/helix-media-log/compare/v1.2.3...v1.2.4) (2026-12-03)
+
+
+### Bug Fixes
+
+* upgrade node runtime 22 > 24 ([f615f6d](https://github.com/adobe/helix-media-log/commit/f615f6d8631260af12d21bf5a520ea1c350024f2))
+
 ## [1.2.3](https://github.com/adobe/helix-media-log/compare/v1.2.2...v1.2.3) (2026-12-01)
 
 
