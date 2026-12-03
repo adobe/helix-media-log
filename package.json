@@ -19,7 +19,7 @@
     "prepare": "husky"
   },
   "wsk": {
-    "nodeVersion": 22,
+    "nodeVersion": 24,
     "name": "helix3/media-log@${version}",
     "memory": 1024,
     "#timeout": "5 minutes",
