@@ -1,3 +1,10 @@
+## [1.2.6](https://github.com/adobe/helix-media-log/compare/v1.2.5...v1.2.6) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @adobe/helix-shared-utils to v3.2.0 ([#108](https://github.com/adobe/helix-media-log/issues/108)) ([65196fe](https://github.com/adobe/helix-media-log/commit/65196fe14337e69637455c64cdbd7830d82479d4))
+
 ## [1.2.5](https://github.com/adobe/helix-media-log/compare/v1.2.4...v1.2.5) (2026-12-08)
 
 
