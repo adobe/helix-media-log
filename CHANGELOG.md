@@ -1,3 +1,10 @@
+## [1.2.8](https://github.com/adobe/helix-media-log/compare/v1.2.7...v1.2.8) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update external fixes to v3.1186.0 ([#110](https://github.com/adobe/helix-media-log/issues/110)) ([411cbaa](https://github.com/adobe/helix-media-log/commit/411cbaa7a0317df5ef7424d7d0b09a7d5a950d03))
+
 ## [1.2.7](https://github.com/adobe/helix-media-log/compare/v1.2.6...v1.2.7) (2026-12-18)
 
 
